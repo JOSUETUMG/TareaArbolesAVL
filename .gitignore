@@ -1,0 +1,15 @@
+# Carpetas de compilación y salida
+[Bb]in/
+[Oo]bj/
+# Carpetas de Visual Studio
+.vs/
+.vscode/
+# Archivos de usuario y temporales
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+# Archivos de caché de NuGet
+packages/
+# Archivos de log
+*.log
